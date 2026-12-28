@@ -1,4 +1,4 @@
-/* JaeyunMedia sw.js — network-first 정적 앱 셸 캐시 (jaeyunmedia-v3).
+/* JaeyunMedia sw.js — network-first 정적 앱 셸 캐시 (jaeyunmedia-v4).
  * - 설치(install) 시 앱 셸(index.html · manifest.webmanifest · 아이콘)만 프리캐시한다.
  *   파일 하나가 없어도(예: PNG 아이콘 업로드 전) 나머지는 캐시되도록 개별로 담는다.
  * - 네트워크 우선: 온라인이면 항상 최신 배포를 받고, 오프라인이면 캐시에서 연다
@@ -8,7 +8,7 @@
  *   POST 등 비-GET 요청도 건드리지 않는다.
  * - 활성화(activate) 시에는 이름이 'jaeyunmedia-'로 시작하는 이전 캐시만 지운다
  *   (같은 출처에 있는 다른 앱의 캐시는 그대로 둔다). */
-const CACHE = 'jaeyunmedia-v3';
+const CACHE = 'jaeyunmedia-v4';
 const CACHE_PREFIX = 'jaeyunmedia-';
 const SCOPE_PATH = new URL('./', self.location.href).pathname;
 const ASSETS = [
